@@ -15,7 +15,7 @@ permissions:
 jobs:
   validate-component:
     if: github.event.client_payload.projectId == 'YTyMFG37ZE4r2pTUgapeE'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
       BCMS_API_URL: https://api.bettercms.ai
@@ -95,4 +95,4 @@ jobs:
           BCMS_API_KEY: ${{ secrets.BCMS_API_KEY_PROD || secrets.BCMS_API_KEY }}
         run: |
           if [ -n "${ROOT_DIR:-}" ] && [ "$ROOT_DIR" != "/" ] && [ "$ROOT_DIR" != "." ]; then cd "$ROOT_DIR"; fi
-          npx --yes @bettercms-ai/preview-runtime@0.6.1 validate
+          npx --yes @bettercms-ai/preview-runtime@0.13.0 validate
