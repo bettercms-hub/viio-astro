@@ -1,0 +1,399 @@
+{
+  "id": "fe8a0658-48ba-42ca-84e9-5dd7e688df4a",
+  "model": "home",
+  "slug": "home",
+  "locale": null,
+  "data": {
+    "nav-a-login": "Login",
+    "nav-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iMTUiIGZpbGw9Im5vbmUiIHZpZXdCb3g9IjAgMCA0OCAxNSIgY2xhc3M9ImFzdHJvLW5lbjdoNXJzIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTQuMDMuMzJjLjE0LjIuMTcuNDIuMDguNjZMOC42MyAxNC41MmEuNy43IDAgMCAxLS42Ni40NEg2LjJhLjcuNyAwIDAgMS0uNjYtLjQ0TC4wNy45OEEuNjIuNjIgMCAwIDEgLjEzLjMyLjY3LjY3IDAgMCAxIC43IDBoNi42OGMuMTggMCAuMzUuMDcuNDkuMjFhLjcuNyAwIDAgMSAuMi41MXYxLjQ2YS43LjcgMCAwIDEtLjIuNTEuNjcuNjcgMCAwIDEtLjUuMjFINC4wNGwzLjA2IDcuN0wxMS4xLjQ0YS43LjcgMCAwIDEgLjY2LS40NGgxLjY4YS42OC42OCAwIDAgMSAuNTguMzJabTUuOCA1LjYyYy4yIDAgLjM3LjA3LjUuMjEuMTQuMTQuMi4zMS4yLjUxdjcuNDhjMCAuMTktLjA2LjM1LS4yLjQ5YS42Ni42NiAwIDAgMS0uNS4yMWgtMS41MWEuNjcuNjcgMCAwIDEtLjUtLjIxLjY3LjY3IDAgMCAxLS4yLS40OVY2LjY2YzAtLjIuMDctLjM3LjItLjUxLjE1LS4xNC4zLS4yMS41LS4yMWgxLjUyWm0wLTUuOTRjLjIgMCAuMzcuMDcuNS4yMS4xNC4xNC4yLjMuMi40OXYzLjdjMCAuMi0uMDYuMzctLjIuNTFhLjY2LjY2IDAgMCAxLS41LjIxaC0xLjUxYS42Ny42NyAwIDAgMS0uNS0uMjEuNy43IDAgMCAxLS4yLS41MVYuN2MwLS4xOS4wNy0uMzUuMi0uNDkuMTUtLjE0LjMtLjIxLjUtLjIxaDEuNTJabTcuOTMgNS45NGMuMiAwIC4zNy4wNy41LjIxLjE0LjE0LjIuMzEuMi41MXY3LjQ4YzAgLjE5LS4wNi4zNS0uMi40OWEuNjYuNjYgMCAwIDEtLjUuMjFoLTEuNTJhLjY3LjY3IDAgMCAxLS40OS0uMjEuNjcuNjcgMCAwIDEtLjItLjQ5VjYuNjZjMC0uMi4wNi0uMzcuMi0uNTFzLjMtLjIxLjUtLjIxaDEuNTFabTAtNS45NGMuMiAwIC4zNy4wNy41LjIxLjE0LjE0LjIuMy4yLjQ5djMuN2MwIC4yLS4wNi4zNy0uMi41MWEuNjYuNjYgMCAwIDEtLjUuMjFoLTEuNTJhLjY3LjY3IDAgMCAxLS40OS0uMjEuNy43IDAgMCAxLS4yLS41MVYuN2MwLS4xOS4wNi0uMzUuMi0uNDlzLjMtLjIxLjUtLjIxaDEuNTFabTExLjUxLjE2Yy4xNi4xMy4yNC4zMS4yNC41NHYxLjVhLjcuNyAwIDAgMS0uMTUuNDUuNy43IDAgMCAxLS40LjI1Yy0uODYuMTctMS41OS41OC0yLjE5IDEuMjJhNC42MyA0LjYzIDAgMCAwLTEuMjIgMy4zM2MwIDEuMzcuNCAyLjQ4IDEuMjIgMy4zNS42LjYzIDEuMzMgMS4wMyAyLjE4IDEuMmEuNy43IDAgMCAxIC40MS4yNWMuMS4xMy4xNS4yOC4xNS40NXYxLjVhLjcuNyAwIDAgMS0uMjQuNTRjLS4xNS4xLS4zLjE2LS40Ni4xNmgtLjEyYTcuMzQgNy4zNCAwIDAgMS02LjA2LTcuNDNjMC0yLjEzLjctMy45MiAyLjA4LTUuMzdBNy4wMSA3LjAxIDAgMCAxIDM4LjcuMDJhLjcuNyAwIDAgMSAuNTguMTRabTYuMjggMS45NGE3LjQ4IDcuNDggMCAwIDEgMi4wOCA1LjM3IDcuMzQgNy4zNCAwIDAgMS02LjA2IDcuNDNoLS4xMmEuNzcuNzcgMCAwIDEtLjQ2LS4xNi43LjcgMCAwIDEtLjI0LS41NHYtMS41YS43LjcgMCAwIDEgLjE1LS40NS43LjcgMCAwIDEgLjQxLS4yNSA0LjA3IDQuMDcgMCAwIDAgMi4xOC0xLjIgNC43IDQuNyAwIDAgMCAxLjIyLTMuMzVjMC0xLjM3LS40LTIuNDgtMS4yMi0zLjMzYTQuMDIgNC4wMiAwIDAgMC0yLjE4LTEuMjIuNy43IDAgMCAxLS40LS4yNS43LjcgMCAwIDEtLjE2LS40NVYuN2MwLS4yMy4wOC0uNC4yNS0uNTRhLjY3LjY3IDAgMCAxIC41Ny0uMTRjMS41Ny4yNyAyLjkuOTYgMy45OCAyLjA4WiI+PC9wYXRoPjwvc3ZnPg==",
+      "altText": ""
+    },
+    "nav-span-viio": "VIIO",
+    "nav-group-home": {
+      "repeatable": [
+        {
+          "_id": "S-HYhx0cUC",
+          "a-home": "Home",
+          "a-home-href": "/"
+        },
+        {
+          "_id": "mI9LFavQjL",
+          "a-home": "About",
+          "a-home-href": "/"
+        },
+        {
+          "_id": "d6roJiFh1G",
+          "a-home": "Contact",
+          "a-home-href": "/"
+        }
+      ]
+    },
+    "nav-a-viio-href": "/",
+    "footer-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iMTUiIGZpbGw9Im5vbmUiIHZpZXdCb3g9IjAgMCA0OCAxNSIgY2xhc3M9ImFzdHJvLWpvNmk0a3FrIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTQuMDMuMzJjLjE0LjIuMTcuNDIuMDguNjZMOC42MyAxNC41MmEuNy43IDAgMCAxLS42Ni40NEg2LjJhLjcuNyAwIDAgMS0uNjYtLjQ0TC4wNy45OEEuNjIuNjIgMCAwIDEgLjEzLjMyLjY3LjY3IDAgMCAxIC43IDBoNi42OGMuMTggMCAuMzUuMDcuNDkuMjFhLjcuNyAwIDAgMSAuMi41MXYxLjQ2YS43LjcgMCAwIDEtLjIuNTEuNjcuNjcgMCAwIDEtLjUuMjFINC4wNGwzLjA2IDcuN0wxMS4xLjQ0YS43LjcgMCAwIDEgLjY2LS40NGgxLjY4YS42OC42OCAwIDAgMSAuNTguMzJabTUuOCA1LjYyYy4yIDAgLjM3LjA3LjUuMjEuMTQuMTQuMi4zMS4yLjUxdjcuNDhjMCAuMTktLjA2LjM1LS4yLjQ5YS42Ni42NiAwIDAgMS0uNS4yMWgtMS41MWEuNjcuNjcgMCAwIDEtLjUtLjIxLjY3LjY3IDAgMCAxLS4yLS40OVY2LjY2YzAtLjIuMDctLjM3LjItLjUxLjE1LS4xNC4zLS4yMS41LS4yMWgxLjUyWm0wLTUuOTRjLjIgMCAuMzcuMDcuNS4yMS4xNC4xNC4yLjMuMi40OXYzLjdjMCAuMi0uMDYuMzctLjIuNTFhLjY2LjY2IDAgMCAxLS41LjIxaC0xLjUxYS42Ny42NyAwIDAgMS0uNS0uMjEuNy43IDAgMCAxLS4yLS41MVYuN2MwLS4xOS4wNy0uMzUuMi0uNDkuMTUtLjE0LjMtLjIxLjUtLjIxaDEuNTJabTcuOTMgNS45NGMuMiAwIC4zNy4wNy41LjIxLjE0LjE0LjIuMzEuMi41MXY3LjQ4YzAgLjE5LS4wNi4zNS0uMi40OWEuNjYuNjYgMCAwIDEtLjUuMjFoLTEuNTJhLjY3LjY3IDAgMCAxLS40OS0uMjEuNjcuNjcgMCAwIDEtLjItLjQ5VjYuNjZjMC0uMi4wNi0uMzcuMi0uNTFzLjMtLjIxLjUtLjIxaDEuNTFabTAtNS45NGMuMiAwIC4zNy4wNy41LjIxLjE0LjE0LjIuMy4yLjQ5djMuN2MwIC4yLS4wNi4zNy0uMi41MWEuNjYuNjYgMCAwIDEtLjUuMjFoLTEuNTJhLjY3LjY3IDAgMCAxLS40OS0uMjEuNy43IDAgMCAxLS4yLS41MVYuN2MwLS4xOS4wNi0uMzUuMi0uNDlzLjMtLjIxLjUtLjIxaDEuNTFabTExLjUxLjE2Yy4xNi4xMy4yNC4zMS4yNC41NHYxLjVhLjcuNyAwIDAgMS0uMTUuNDUuNy43IDAgMCAxLS40LjI1Yy0uODYuMTctMS41OS41OC0yLjE5IDEuMjJhNC42MyA0LjYzIDAgMCAwLTEuMjIgMy4zM2MwIDEuMzcuNCAyLjQ4IDEuMjIgMy4zNS42LjYzIDEuMzMgMS4wMyAyLjE4IDEuMmEuNy43IDAgMCAxIC40MS4yNWMuMS4xMy4xNS4yOC4xNS40NXYxLjVhLjcuNyAwIDAgMS0uMjQuNTRjLS4xNS4xLS4zLjE2LS40Ni4xNmgtLjEyYTcuMzQgNy4zNCAwIDAgMS02LjA2LTcuNDNjMC0yLjEzLjctMy45MiAyLjA4LTUuMzdBNy4wMSA3LjAxIDAgMCAxIDM4LjcuMDJhLjcuNyAwIDAgMSAuNTguMTRabTYuMjggMS45NGE3LjQ4IDcuNDggMCAwIDEgMi4wOCA1LjM3IDcuMzQgNy4zNCAwIDAgMS02LjA2IDcuNDNoLS4xMmEuNzcuNzcgMCAwIDEtLjQ2LS4xNi43LjcgMCAwIDEtLjI0LS41NHYtMS41YS43LjcgMCAwIDEgLjE1LS40NS43LjcgMCAwIDEgLjQxLS4yNSA0LjA3IDQuMDcgMCAwIDAgMi4xOC0xLjIgNC43IDQuNyAwIDAgMCAxLjIyLTMuMzVjMC0xLjM3LS40LTIuNDgtMS4yMi0zLjMzYTQuMDIgNC4wMiAwIDAgMC0yLjE4LTEuMjIuNy43IDAgMCAxLS40LS4yNS43LjcgMCAwIDEtLjE2LS40NVYuN2MwLS4yMy4wOC0uNC4yNS0uNTRhLjY3LjY3IDAgMCAxIC41Ny0uMTRjMS41Ny4yNyAyLjkuOTYgMy45OCAyLjA4WiI+PC9wYXRoPjwvc3ZnPg==",
+      "altText": ""
+    },
+    "nav-a-login-href": "https://github.com/sijad/viio-astro",
+    "footer-p-2026-viio": {
+      "html": "© 2026 VIIO",
+      "value": [
+        {
+          "_key": "P3gY9zoaVmCo",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "KZcIJixIANXi",
+              "text": "© 2026 VIIO",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-span-get-started": "Get Started",
+    "plans-group-free-plan": {
+      "repeatable": [
+        {
+          "_id": "K4DhvtfNE6",
+          "p-0month": 0,
+          "h3-free-plan": "Free Plan",
+          "span-get-started-free": "Get Started Free",
+          "list-up-to-50-accounts": [
+            "Up to 50 accounts",
+            "Unlimited projects",
+            "Chat support",
+            "Email support",
+            "Custom onboarding"
+          ],
+          "span-get-started-free-2": "Get Started Free"
+        },
+        {
+          "_id": "3qdDbT8wbh",
+          "p-0month": 20,
+          "h3-free-plan": "Premium Plan",
+          "span-get-started-free": "Start 14-Day Trial",
+          "list-up-to-50-accounts": [
+            "Up to 50 accounts",
+            "Unlimited projects",
+            "Priority chat support",
+            "Email support",
+            "Custom onboarding assistance"
+          ],
+          "span-get-started-free-2": "Start 14-Day Trial"
+        }
+      ]
+    },
+    "plans-h2-plans-pricing": "Plans & Pricing",
+    "build-p-viio-is-an-open": {
+      "html": "VIIO is an open-source Astro template that you can start using today. give VIIO a try!",
+      "value": [
+        {
+          "_key": "fK7ZYFRQgaFf",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "pUzghIRsEruS",
+              "text": "VIIO is an open-source Astro template that you can start using today. give VIIO a try!",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "group-set-up-in-minutes": {
+      "repeatable": [
+        {
+          "_id": "SOSx02AX-h",
+          "h3-set-up-in-minutes": "Set up in minutes",
+          "p-create-your-workspace-invite": {
+            "html": "Create your workspace, invite your team, and configure projects effortlessly—no complex onboarding or technical setup required.",
+            "value": [
+              {
+                "_key": "e7cIkLecugg0",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "fucr6ymwTKAO",
+                    "text": "Create your workspace, invite your team, and configure projects effortlessly—no complex onboarding or technical setup required.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "WmHfQZdIwj",
+          "h3-set-up-in-minutes": "Collaborate without friction",
+          "p-create-your-workspace-invite": {
+            "html": "Centralize communication, assets, and tasks in one place so everyone stays aligned and productive.",
+            "value": [
+              {
+                "_key": "7rRp2Lk3r7PS",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "yLQ8BYg3sGd4",
+                    "text": "Centralize communication, assets, and tasks in one place so everyone stays aligned and productive.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "UmKEqIyis3",
+          "h3-set-up-in-minutes": "Deliver measurable results",
+          "p-create-your-workspace-invite": {
+            "html": "Track progress in real time, optimize workflows, and ship projects faster with complete visibility.",
+            "value": [
+              {
+                "_key": "yGltq8U94jEJ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "BmFYO0k5j3mX",
+                    "text": "Track progress in real time, optimize workflows, and ship projects faster with complete visibility.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "footer-a-created-by-sijad": "Created by Sijad",
+    "designed-span-try-it-today": "Try It Today",
+    "for-group-for-modern-teams": {
+      "repeatable": [
+        {
+          "_id": "o2NnAYKNzY",
+          "h2-for-modern-teams": "For modern teams",
+          "p-every-feature-is-designed": {
+            "html": "Every feature is designed to reduce complexity and maximize execution speed.",
+            "value": [
+              {
+                "_key": "bu54TLHDPBul",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "F2Et5esKEpQl",
+                    "text": "Every feature is designed to reduce complexity and maximize execution speed.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "10wcmK2WN-",
+          "h2-for-modern-teams": "Scales as you grow",
+          "p-every-feature-is-designed": {
+            "html": "Whether you’re a solo creator or a global team, the platform adapts to your workflow.",
+            "value": [
+              {
+                "_key": "ibvPNN0NVsEq",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "fWzcGmbhq2mN",
+                    "text": "Whether you’re a solo creator or a global team, the platform adapts to your workflow.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "zPcXvioTcl",
+          "h2-for-modern-teams": "Real outcomes",
+          "p-every-feature-is-designed": {
+            "html": "Less busywork, more progress—so you can deliver meaningful results consistently.",
+            "value": [
+              {
+                "_key": "MnwV5LARUzhh",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "XytvnxoLS5zL",
+                    "text": "Less busywork, more progress—so you can deliver meaningful results consistently.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "group-who-is-this-platform": {
+      "repeatable": [
+        {
+          "_id": "3rLTyrPiFd",
+          "span-who-is-this-platform": "Who is this platform for?",
+          "div-its-built-for-creators": "It’s built for creators, startups, agencies, and teams who want to move faster without sacrificing quality or control."
+        },
+        {
+          "_id": "EZP93DnSlN",
+          "span-who-is-this-platform": "Can I upgrade or downgrade at any time?",
+          "div-its-built-for-creators": "Yes. You can change plans whenever you need, with no penalties or long-term contracts."
+        },
+        {
+          "_id": "sn5F2zlwoV",
+          "span-who-is-this-platform": "Does the free plan really cost nothing?",
+          "div-its-built-for-creators": "Absolutely. The free plan gives you full access to core features so you can evaluate the platform with confidence."
+        },
+        {
+          "_id": "OvU3VJst5D",
+          "span-who-is-this-platform": "Is my data secure?",
+          "div-its-built-for-creators": "Yes. We use industry-standard security practices to protect your data and ensure reliability."
+        },
+        {
+          "_id": "ER6lTdvZuz",
+          "span-who-is-this-platform": "Do you offer support during onboarding?",
+          "div-its-built-for-creators": "Premium users receive guided onboarding and priority support to ensure a smooth start."
+        }
+      ]
+    },
+    "nav-span-toggle-mobile-menu": "Toggle Mobile Menu",
+    "sec1-p-from-first-concept-to": {
+      "html": "From first concept to final delivery, our tools streamline collaboration, eliminate bottlenecks, and keep your team focused on what matters most: results. Simple to adopt, powerful at scale.",
+      "value": [
+        {
+          "_key": "UStWzvljblMK",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "eRwbBQZGliYP",
+              "text": "From first concept to final delivery, our tools streamline collaboration, eliminate bottlenecks, and keep your team focused on what matters most: results. Simple to adopt, powerful at scale.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-a-created-by-sijad-href": "https://hashemian.me/",
+    "plans-p-start-for-free-upgrade": {
+      "html": "Start for free, upgrade when you’re ready. No hidden fees, no long-term commitments.",
+      "value": [
+        {
+          "_key": "183csRXBHVBV",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "zRgrZPI68BUO",
+              "text": "Start for free, upgrade when you’re ready. No hidden fees, no long-term commitments.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "sec1-h2-a-platform-designed-to": "A platform designed to turn ideas into impact",
+    "designed-img-dashboard-overview": {
+      "id": "1db12d39-df2c-43ee-a873-dac65b9413ef",
+      "url": "https://cdn.bettercms.ai/media/1db12d39-df2c-43ee-a873-dac65b9413ef/image-1.jpg?v=1",
+      "name": "image-1.jpg",
+      "altText": "Dashboard overview"
+    },
+    "designed-group-creative-firepower": {
+      "repeatable": [
+        {
+          "_id": "qaUG9Ua0GY",
+          "div-creative-firepower": "Creative Firepower"
+        },
+        {
+          "_id": "8dvNHn-gdR",
+          "div-creative-firepower": "Built for Speed"
+        },
+        {
+          "_id": "TEdtwL59EW",
+          "div-creative-firepower": "Trusted by Professionals"
+        },
+        {
+          "_id": "w94i1TMEqq",
+          "div-creative-firepower": "Simple, Transparent Pricing"
+        }
+      ]
+    },
+    "designed-h2-designed-for-teams-that": "Designed for teams that value clarity and speed",
+    "build-h1-build-faster-launch-smarter": "Build Faster. Launch Smarter.",
+    "designed-img-analytics-and-reporting": {
+      "id": "413bf954-3087-45c4-993d-b4bce0fed76a",
+      "url": "https://cdn.bettercms.ai/media/413bf954-3087-45c4-993d-b4bce0fed76a/image-3.jpg?v=1",
+      "name": "image-3.jpg",
+      "altText": "Analytics and reporting"
+    },
+    "designed-p-a-clean-interface-powerful": {
+      "html": "A clean interface, powerful features, and thoughtful details come together to help your team move faster—without sacrificing quality.",
+      "value": [
+        {
+          "_key": "YswrUhb0SWxF",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "nr7LCmdaHHlw",
+              "text": "A clean interface, powerful features, and thoughtful details come together to help your team move faster—without sacrificing quality.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "designed-img-project-collaboration-view": {
+      "id": "da897a5a-613f-41dc-8c68-171b310bda82",
+      "url": "https://cdn.bettercms.ai/media/da897a5a-613f-41dc-8c68-171b310bda82/image-2.jpg?v=1",
+      "name": "image-2.jpg",
+      "altText": "Project collaboration view"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "dd20165f-3ff3-4449-8709-23708464a01f",
+  "slug": "home",
+  "title": "Home | Modern Visual Experience",
+  "blocks": [
+    {
+      "id": "ql-q13FP4sXnyqcSJ_e_z",
+      "type": "component",
+      "label": "Build",
+      "props": {
+        "bind": "build",
+        "componentId": "a6c5ebfd-736e-46bf-a5eb-18d34f8d9c57"
+      }
+    },
+    {
+      "id": "lX8T0DuFKPJkOvQfMpZI1",
+      "type": "component",
+      "label": "Sec1",
+      "props": {
+        "bind": "sec1",
+        "componentId": "b55b2211-a886-41eb-9f25-06e898e3e0b0"
+      }
+    },
+    {
+      "id": "plcWwChSkeHaaYzMUeWi5",
+      "type": "component",
+      "label": "Set Up In Minutes",
+      "props": {
+        "bind": "group-set-up-in-minutes",
+        "componentId": "73c5ca58-98fa-417a-b3a4-1010899e2e79"
+      }
+    },
+    {
+      "id": "ZDfNV5XKVaZXLaGNWRblO",
+      "type": "component",
+      "label": "Designed",
+      "props": {
+        "bind": "designed",
+        "componentId": "b3481197-cdc2-421b-affc-1640e85d97ae"
+      }
+    },
+    {
+      "id": "-vJDLo-l8-QfOpIYZMW4h",
+      "type": "component",
+      "label": "For",
+      "props": {
+        "bind": "for",
+        "componentId": "5596341f-b5bc-4d1a-ac71-2bb69c7903fe"
+      }
+    },
+    {
+      "id": "yibOz2qAkDL-W3w-OfnQY",
+      "type": "component",
+      "label": "Plans",
+      "props": {
+        "bind": "plans",
+        "componentId": "277f757b-e6df-4763-b56c-df78b5411f98"
+      }
+    },
+    {
+      "id": "qEEi2nX4jKigWrT25KBMv",
+      "type": "component",
+      "label": "Who Is This Platform",
+      "props": {
+        "bind": "group-who-is-this-platform",
+        "componentId": "83e307db-4770-4c93-95f7-6ed6f63ad877"
+      }
+    },
+    {
+      "id": "FolA1d1W7O8bDC-Nye2rL",
+      "type": "component",
+      "label": "FAQ",
+      "props": {
+        "bind": "faqs",
+        "componentId": "6a0339cd-7443-4252-9542-5b5efe9220a3"
+      }
+    },
+    {
+      "id": "4V_4eYToZSGSy3xHqTZUZ",
+      "type": "component",
+      "label": "Logo cloud",
+      "props": {
+        "bind": "logos",
+        "componentId": "a787d0bd-4697-4769-bf91-358f4bfa52b9"
+      }
+    },
+    {
+      "id": "_kJoqeoZLWsm2JTzN225X",
+      "type": "component",
+      "props": {
+        "bind": "sec2",
+        "componentId": ""
+      }
+    },
+    {
+      "id": "xDdyFVkdujB_nc0Qbz8ZZ",
+      "type": "component",
+      "label": "Designed For Teams That Value Clarity",
+      "props": {
+        "bind": "designed-6",
+        "componentId": ""
+      }
+    },
+    {
+      "id": "QsH949ejlJPTPjC5NDXtd",
+      "type": "component",
+      "props": {
+        "bind": "sec8",
+        "componentId": ""
+      }
+    }
+  ]
+}
